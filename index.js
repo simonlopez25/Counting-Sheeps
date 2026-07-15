@@ -6,7 +6,7 @@ function countSheeps(list) {
   return "There are " + sheepCount + " sheeps in total";
 }
 
-const list1 = [
+list1 = [
   true,
   true,
   true,
@@ -37,3 +37,6 @@ const list2 = [false, false, false];
 
 document.getElementById("resultado").innerText = countSheeps(list1);
 document.getElementById("resultado2").innerText = countSheeps(list2);
+
+console.log("Result 1: " + countSheeps(list1));
+console.log("Result 2: " + countSheeps(list2));
